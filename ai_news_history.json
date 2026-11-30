@@ -2796,5 +2796,113 @@
     "category": "Autonomous Agents & Self-Improvement",
     "score": 61,
     "discovered_at": "2026-11-28 09:45:25 IST"
+  },
+  "b6e8942e68fd8d35": {
+    "id": "b6e8942e68fd8d35",
+    "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+    "source": "arXiv / Hugging Face (93 upvotes)",
+    "url": "https://huggingface.co/papers/2611.35081",
+    "crux": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget.",
+    "key_points": [
+      "💡 **Core Innovation:** World-action models promise to turn predictive scene representations directly into driving decisions.",
+      "📊 **Key Results:** Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget.",
+      "🚀 **Paradigm Shift:** Predicting future appearance, geometry, and semantics during training encourages the shared backbone to encode long-horizon scene dynamics, while deployment retains only the trajectory pathway."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.35081.pdf",
+    "category": "Autonomous Agents & Self-Improvement",
+    "score": 93,
+    "discovered_at": "2026-11-30 10:59:24 IST"
+  },
+  "270581d65504065d": {
+    "id": "270581d65504065d",
+    "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+    "source": "arXiv / Hugging Face (71 upvotes)",
+    "url": "https://huggingface.co/papers/2611.24578",
+    "crux": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance.",
+    "key_points": [
+      "💡 **Core Innovation:** Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself.",
+      "📊 **Key Results:** However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance.",
+      "🚀 **Why It Matters:** Experimental results on ten visual reasoning benchmarks show that BaseRSI consistently improves a base vision-language model both in distribution and on held-out benchmarks."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.24578.pdf",
+    "category": "Autonomous Agents & Self-Improvement",
+    "score": 71,
+    "discovered_at": "2026-11-30 10:59:24 IST"
+  },
+  "2e4b9e6e3687e994": {
+    "id": "2e4b9e6e3687e994",
+    "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+    "source": "arXiv / Hugging Face (55 upvotes)",
+    "url": "https://huggingface.co/papers/2611.36088",
+    "crux": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds.",
+    "key_points": [
+      "💡 **Core Innovation:** Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use.",
+      "📊 **Key Results:** Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use.",
+      "🚀 **Why It Matters:** These findings highlight the need to evaluate whether generated worlds remain controllable, retain previously observed content, and evolve coherently throughout interaction."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.36088.pdf",
+    "category": "Frontier AI Research",
+    "score": 55,
+    "discovered_at": "2026-11-30 10:59:24 IST"
+  },
+  "785cb00245d0351d": {
+    "id": "785cb00245d0351d",
+    "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+    "source": "arXiv / Hugging Face (45 upvotes)",
+    "url": "https://huggingface.co/papers/2611.32172",
+    "crux": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata.",
+    "key_points": [
+      "💡 **Core Innovation:** CameraLogBench is built on professionally shot footage and tests whether multimodal models can identify the curve, with a probe that removes the correct option to expose guessing from priors.",
+      "📊 **Key Results:** MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work.",
+      "🚀 **Paradigm Shift:** We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.32172.pdf",
+    "category": "Reasoning & Frontier Architectures",
+    "score": 45,
+    "discovered_at": "2026-11-30 10:59:24 IST"
+  },
+  "44b286f836c8e3a6": {
+    "id": "44b286f836c8e3a6",
+    "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+    "source": "arXiv / Hugging Face (37 upvotes)",
+    "url": "https://huggingface.co/papers/2611.37375",
+    "crux": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets.",
+    "key_points": [
+      "💡 **Core Innovation:** However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets.",
+      "📊 **Key Results:** However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets.",
+      "🚀 **Why It Matters:** Further analyses confirm sub-second latency, superior calibration, order invariance, action-set scaling, and inference speedup."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.37375.pdf",
+    "category": "Autonomous Agents & Self-Improvement",
+    "score": 37,
+    "discovered_at": "2026-11-30 10:59:24 IST"
+  },
+  "da1fcd83b5bdf1e6": {
+    "id": "da1fcd83b5bdf1e6",
+    "title": "Muse: Meta's personal AI agent, features & capabilities",
+    "source": "Meta AI Research",
+    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5fLV8wMFJYVllGcUE4UkFJVGZQS3NDR1hCN21Fd2RmUTVOSXFibS0zRGdxV1A3dldXekZxbmd3?oc=5",
+    "crux": "<a href=\" target=\"_blank\">Muse: Meta's personal AI agent, features & capabilities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AI at Meta</font>",
+    "key_points": [],
+    "pdf_url": null,
+    "category": "Autonomous Agents & Self-Improvement",
+    "score": 95,
+    "discovered_at": "2026-11-30 10:59:26 IST"
+  },
+  "97b43822f52d8fe7": {
+    "id": "97b43822f52d8fe7",
+    "title": "AI learns from us. How can we learn from AI?",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+    "crux": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US.",
+    "key_points": [
+      "💡 **Core Innovation:** The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US.",
+      "📊 **Key Results:** “Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science.",
+      "🚀 **Paradigm Shift:** The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US."
+    ],
+    "pdf_url": null,
+    "category": "Frontier AI Research",
+    "score": 90,
+    "discovered_at": "2026-11-30 10:59:26 IST"
   }
 }
