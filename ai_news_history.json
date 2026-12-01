@@ -2904,5 +2904,129 @@
     "category": "Frontier AI Research",
     "score": 90,
     "discovered_at": "2026-11-30 10:59:26 IST"
+  },
+  "fc71b001bc361b46": {
+    "id": "fc71b001bc361b46",
+    "title": "When Does Temporal Grounding Help Video Reasoning?",
+    "source": "arXiv / Hugging Face (67 upvotes)",
+    "url": "https://huggingface.co/papers/2611.37452",
+    "crux": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance.",
+    "key_points": [
+      "💡 **Core Innovation:** Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question.",
+      "📊 **Key Results:** Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance.",
+      "🚀 **Why It Matters:** Finally, better temporal grounding improves accuracy only for high-reliance models, showing that temporal grounding helps video reasoning only when the answer relies on it."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.37452.pdf",
+    "category": "Reasoning & Frontier Architectures",
+    "score": 67,
+    "discovered_at": "2026-12-01 18:34:40 IST"
+  },
+  "f672c104f9932b65": {
+    "id": "f672c104f9932b65",
+    "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+    "source": "arXiv / Hugging Face (55 upvotes)",
+    "url": "https://huggingface.co/papers/2611.40972",
+    "crux": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes. A complementary capability is still underexplored: whether a model can continuously monitor a causal driving video stream and issue a calibrated alert when a user-specified condition is met.",
+    "key_points": [
+      "💡 **Core Innovation:** Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes.",
+      "📊 **Key Results:** Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes.",
+      "🚀 **Why It Matters:** Resources are available at and"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.40972.pdf",
+    "category": "Reasoning & Frontier Architectures",
+    "score": 55,
+    "discovered_at": "2026-12-01 18:34:40 IST"
+  },
+  "8970f215afbe02ec": {
+    "id": "8970f215afbe02ec",
+    "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+    "source": "arXiv / Hugging Face (52 upvotes)",
+    "url": "https://huggingface.co/papers/2611.41909",
+    "crux": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning.",
+    "key_points": [
+      "💡 **Core Innovation:** However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning.",
+      "📊 **Key Results:** Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions.",
+      "🚀 **Paradigm Shift:** Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.41909.pdf",
+    "category": "Autonomous Agents & Self-Improvement",
+    "score": 52,
+    "discovered_at": "2026-12-01 18:34:40 IST"
+  },
+  "571b0106ec8edf86": {
+    "id": "571b0106ec8edf86",
+    "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+    "source": "arXiv / Hugging Face (32 upvotes)",
+    "url": "https://huggingface.co/papers/2611.41506",
+    "crux": "Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling. However, these approaches depend on an external representation model.",
+    "key_points": [
+      "💡 **Core Innovation:** Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling.",
+      "📊 **Key Results:** However, these approaches depend on an external representation model.",
+      "🚀 **Paradigm Shift:** Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.41506.pdf",
+    "category": "Reasoning & Frontier Architectures",
+    "score": 32,
+    "discovered_at": "2026-12-01 18:34:40 IST"
+  },
+  "8568c5dc0b543f6a": {
+    "id": "8568c5dc0b543f6a",
+    "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+    "source": "arXiv / Hugging Face (25 upvotes)",
+    "url": "https://huggingface.co/papers/2611.41879",
+    "crux": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and actions in images, videos, and interactive feedback.",
+    "key_points": [
+      "💡 **Core Innovation:** Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks.",
+      "📊 **Key Results:** Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks.",
+      "🚀 **Why It Matters:** To support further research, resources are available at"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.41879.pdf",
+    "category": "Autonomous Agents & Self-Improvement",
+    "score": 25,
+    "discovered_at": "2026-12-01 18:34:40 IST"
+  },
+  "d0d27ffed78166bc": {
+    "id": "d0d27ffed78166bc",
+    "title": "Science at the Frontier: How scientists use ChatGPT",
+    "source": "OpenAI Research",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jSmJUUzJxRk9IWEcxeklYTWlPQmlNMFNuT1g1Vk9sZUVwNll0bGRvZ1VMcXhSeFdnSkttUGRXZUFCUDdNUDBFdkgyaGJqYjV5LUQ1Z3pHUTA3aGRqVFE?oc=5",
+    "crux": "<a href=\" target=\"_blank\">Science at the Frontier: How scientists use ChatGPT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+    "key_points": [],
+    "pdf_url": null,
+    "category": "Frontier AI Research",
+    "score": 95,
+    "discovered_at": "2026-12-01 18:34:41 IST"
+  },
+  "c7dbe687caa5617a": {
+    "id": "c7dbe687caa5617a",
+    "title": "Building the next cognitive network",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "crux": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management.",
+    "key_points": [
+      "💡 **Core Innovation:** This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management.",
+      "📊 **Key Results:** Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;",
+      "🚀 **Why It Matters:** Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;"
+    ],
+    "pdf_url": null,
+    "category": "Autonomous Agents & Self-Improvement",
+    "score": 90,
+    "discovered_at": "2026-12-01 18:34:42 IST"
+  },
+  "c64e86780b3290d3": {
+    "id": "c64e86780b3290d3",
+    "title": "Securing the enterprise with AI detection and response",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "crux": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results.",
+    "key_points": [
+      "💡 **Core Innovation:** It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results.",
+      "📊 **Key Results:** It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results.",
+      "🚀 **Why It Matters:** The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;"
+    ],
+    "pdf_url": null,
+    "category": "Autonomous Agents & Self-Improvement",
+    "score": 90,
+    "discovered_at": "2026-12-01 18:34:42 IST"
   }
 }

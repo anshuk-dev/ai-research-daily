@@ -3,107 +3,121 @@
 > Automated high-signal executive intelligence briefing covering cutting-edge AI breakthroughs, research papers, and paradigm shifts from top primary sources (OpenAI, Google DeepMind, Anthropic, arXiv, Hugging Face, MIT Tech Review).
 
 [![AI Daily Briefing](https://github.com/actions/workflows/ai_daily_brief.yml/badge.svg)](https://github.com/actions/workflows/ai_daily_brief.yml)
-**Latest Edition:** `30 November 2026`  
+**Latest Edition:** `02 December 2026`  
 **Delivery Inboxes:** `anshu.airesearch@gmail.com`
 
 ---
 
 ## 🔬 Today's Top Breakthroughs & Paradigm Shifts
 
-### 1. EponaX: Recipes for Training and Deploying World-Action Models in the Real World
-**🏛️ Source:** `arXiv / Hugging Face (93 upvotes)` &bull; **🏷️ Pillar:** `Autonomous Agents & Self-Improvement`
+### 1. When Does Temporal Grounding Help Video Reasoning?
+**🏛️ Source:** `arXiv / Hugging Face (67 upvotes)` &bull; **🏷️ Pillar:** `Reasoning & Frontier Architectures`
 
 > **The Crux (Simple English):**  
-> World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget.
+> Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance.
 
 **Key Takeaways & Paradigm Shift:**
-  - 💡 **Core Innovation:** World-action models promise to turn predictive scene representations directly into driving decisions.
-  - 📊 **Key Results:** Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget.
-  - 🚀 **Paradigm Shift:** Predicting future appearance, geometry, and semantics during training encourages the shared backbone to encode long-horizon scene dynamics, while deployment retains only the trajectory pathway.
+  - 💡 **Core Innovation:** Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question.
+  - 📊 **Key Results:** Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance.
+  - 🚀 **Why It Matters:** Finally, better temporal grounding improves accuracy only for high-reliance models, showing that temporal grounding helps video reasoning only when the answer relies on it.
 
-🔗 **Primary Source URL:** [https://huggingface.co/papers/2611.35081](https://huggingface.co/papers/2611.35081) &bull; [📥 Download PDF](https://arxiv.org/pdf/2611.35081.pdf)
+🔗 **Primary Source URL:** [https://huggingface.co/papers/2611.37452](https://huggingface.co/papers/2611.37452) &bull; [📥 Download PDF](https://arxiv.org/pdf/2611.37452.pdf)
 
 ---
-### 2. BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization
-**🏛️ Source:** `arXiv / Hugging Face (71 upvotes)` &bull; **🏷️ Pillar:** `Autonomous Agents & Self-Improvement`
+### 2. DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video
+**🏛️ Source:** `arXiv / Hugging Face (55 upvotes)` &bull; **🏷️ Pillar:** `Reasoning & Frontier Architectures`
 
 > **The Crux (Simple English):**  
-> Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance.
+> Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes. A complementary capability is still underexplored: whether a model can continuously monitor a causal driving video stream and issue a calibrated alert when a user-specified condition is met.
 
 **Key Takeaways & Paradigm Shift:**
-  - 💡 **Core Innovation:** Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself.
-  - 📊 **Key Results:** However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance.
-  - 🚀 **Why It Matters:** Experimental results on ten visual reasoning benchmarks show that BaseRSI consistently improves a base vision-language model both in distribution and on held-out benchmarks.
+  - 💡 **Core Innovation:** Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes.
+  - 📊 **Key Results:** Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes.
+  - 🚀 **Why It Matters:** Resources are available at and
 
-🔗 **Primary Source URL:** [https://huggingface.co/papers/2611.24578](https://huggingface.co/papers/2611.24578) &bull; [📥 Download PDF](https://arxiv.org/pdf/2611.24578.pdf)
+🔗 **Primary Source URL:** [https://huggingface.co/papers/2611.40972](https://huggingface.co/papers/2611.40972) &bull; [📥 Download PDF](https://arxiv.org/pdf/2611.40972.pdf)
 
 ---
-### 3. LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction
-**🏛️ Source:** `arXiv / Hugging Face (55 upvotes)` &bull; **🏷️ Pillar:** `Frontier AI Research`
+### 3. Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation
+**🏛️ Source:** `arXiv / Hugging Face (52 upvotes)` &bull; **🏷️ Pillar:** `Autonomous Agents & Self-Improvement`
 
 > **The Crux (Simple English):**  
-> Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds.
+> Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning.
 
 **Key Takeaways & Paradigm Shift:**
-  - 💡 **Core Innovation:** Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use.
-  - 📊 **Key Results:** Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use.
-  - 🚀 **Why It Matters:** These findings highlight the need to evaluate whether generated worlds remain controllable, retain previously observed content, and evolve coherently throughout interaction.
+  - 💡 **Core Innovation:** However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning.
+  - 📊 **Key Results:** Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions.
+  - 🚀 **Paradigm Shift:** Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions.
 
-🔗 **Primary Source URL:** [https://huggingface.co/papers/2611.36088](https://huggingface.co/papers/2611.36088) &bull; [📥 Download PDF](https://arxiv.org/pdf/2611.36088.pdf)
+🔗 **Primary Source URL:** [https://huggingface.co/papers/2611.41909](https://huggingface.co/papers/2611.41909) &bull; [📥 Download PDF](https://arxiv.org/pdf/2611.41909.pdf)
 
 ---
-### 4. MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?
-**🏛️ Source:** `arXiv / Hugging Face (45 upvotes)` &bull; **🏷️ Pillar:** `Reasoning & Frontier Architectures`
+### 4. GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion
+**🏛️ Source:** `arXiv / Hugging Face (32 upvotes)` &bull; **🏷️ Pillar:** `Reasoning & Frontier Architectures`
 
 > **The Crux (Simple English):**  
-> MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata.
+> Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling. However, these approaches depend on an external representation model.
 
 **Key Takeaways & Paradigm Shift:**
-  - 💡 **Core Innovation:** CameraLogBench is built on professionally shot footage and tests whether multimodal models can identify the curve, with a probe that removes the correct option to expose guessing from priors.
-  - 📊 **Key Results:** MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work.
-  - 🚀 **Paradigm Shift:** We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata.
+  - 💡 **Core Innovation:** Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling.
+  - 📊 **Key Results:** However, these approaches depend on an external representation model.
+  - 🚀 **Paradigm Shift:** Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling.
 
-🔗 **Primary Source URL:** [https://huggingface.co/papers/2611.32172](https://huggingface.co/papers/2611.32172) &bull; [📥 Download PDF](https://arxiv.org/pdf/2611.32172.pdf)
+🔗 **Primary Source URL:** [https://huggingface.co/papers/2611.41506](https://huggingface.co/papers/2611.41506) &bull; [📥 Download PDF](https://arxiv.org/pdf/2611.41506.pdf)
 
 ---
-### 5. LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model
-**🏛️ Source:** `arXiv / Hugging Face (37 upvotes)` &bull; **🏷️ Pillar:** `Autonomous Agents & Self-Improvement`
+### 5. Vision in the Era of Agents: Toward Recursive Self-Improvement
+**🏛️ Source:** `arXiv / Hugging Face (25 upvotes)` &bull; **🏷️ Pillar:** `Autonomous Agents & Self-Improvement`
 
 > **The Crux (Simple English):**  
-> A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets.
+> Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and actions in images, videos, and interactive feedback.
 
 **Key Takeaways & Paradigm Shift:**
-  - 💡 **Core Innovation:** However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets.
-  - 📊 **Key Results:** However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets.
-  - 🚀 **Why It Matters:** Further analyses confirm sub-second latency, superior calibration, order invariance, action-set scaling, and inference speedup.
+  - 💡 **Core Innovation:** Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks.
+  - 📊 **Key Results:** Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks.
+  - 🚀 **Why It Matters:** To support further research, resources are available at
 
-🔗 **Primary Source URL:** [https://huggingface.co/papers/2611.37375](https://huggingface.co/papers/2611.37375) &bull; [📥 Download PDF](https://arxiv.org/pdf/2611.37375.pdf)
+🔗 **Primary Source URL:** [https://huggingface.co/papers/2611.41879](https://huggingface.co/papers/2611.41879) &bull; [📥 Download PDF](https://arxiv.org/pdf/2611.41879.pdf)
 
 ---
-### 6. Muse: Meta's personal AI agent, features & capabilities
-**🏛️ Source:** `Meta AI Research` &bull; **🏷️ Pillar:** `Autonomous Agents & Self-Improvement`
+### 6. Science at the Frontier: How scientists use ChatGPT
+**🏛️ Source:** `OpenAI Research` &bull; **🏷️ Pillar:** `Frontier AI Research`
 
 > **The Crux (Simple English):**  
-> <a href=" target="_blank">Muse: Meta's personal AI agent, features & capabilities</a>&nbsp;&nbsp;<font color="#6f6f6f">AI at Meta</font>
+> <a href=" target="_blank">Science at the Frontier: How scientists use ChatGPT</a>&nbsp;&nbsp;<font color="#6f6f6f">OpenAI</font>
 
 **Key Takeaways & Paradigm Shift:**
 
 
-🔗 **Primary Source URL:** [https://news.google.com/rss/articles/CBMiPkFVX3lxTE5fLV8wMFJYVllGcUE4UkFJVGZQS3NDR1hCN21Fd2RmUTVOSXFibS0zRGdxV1A3dldXekZxbmd3?oc=5](https://news.google.com/rss/articles/CBMiPkFVX3lxTE5fLV8wMFJYVllGcUE4UkFJVGZQS3NDR1hCN21Fd2RmUTVOSXFibS0zRGdxV1A3dldXekZxbmd3?oc=5)
+🔗 **Primary Source URL:** [https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jSmJUUzJxRk9IWEcxeklYTWlPQmlNMFNuT1g1Vk9sZUVwNll0bGRvZ1VMcXhSeFdnSkttUGRXZUFCUDdNUDBFdkgyaGJqYjV5LUQ1Z3pHUTA3aGRqVFE?oc=5](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jSmJUUzJxRk9IWEcxeklYTWlPQmlNMFNuT1g1Vk9sZUVwNll0bGRvZ1VMcXhSeFdnSkttUGRXZUFCUDdNUDBFdkgyaGJqYjV5LUQ1Z3pHUTA3aGRqVFE?oc=5)
 
 ---
-### 7. AI learns from us. How can we learn from AI?
-**🏛️ Source:** `MIT Technology Review` &bull; **🏷️ Pillar:** `Frontier AI Research`
+### 7. Building the next cognitive network
+**🏛️ Source:** `MIT Technology Review` &bull; **🏷️ Pillar:** `Autonomous Agents & Self-Improvement`
 
 > **The Crux (Simple English):**  
-> “Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US.
+> For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management.
 
 **Key Takeaways & Paradigm Shift:**
-  - 💡 **Core Innovation:** The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US.
-  - 📊 **Key Results:** “Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science.
-  - 🚀 **Paradigm Shift:** The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US.
+  - 💡 **Core Innovation:** This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management.
+  - 📊 **Key Results:** Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;
+  - 🚀 **Why It Matters:** Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;
 
-🔗 **Primary Source URL:** [https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/](https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/)
+🔗 **Primary Source URL:** [https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/)
+
+---
+### 8. Securing the enterprise with AI detection and response
+**🏛️ Source:** `MIT Technology Review` &bull; **🏷️ Pillar:** `Autonomous Agents & Self-Improvement`
+
+> **The Crux (Simple English):**  
+> A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results.
+
+**Key Takeaways & Paradigm Shift:**
+  - 💡 **Core Innovation:** It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results.
+  - 📊 **Key Results:** It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results.
+  - 🚀 **Why It Matters:** The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;
+
+🔗 **Primary Source URL:** [https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/)
 
 
 ---
