@@ -3028,5 +3028,97 @@
     "category": "Autonomous Agents & Self-Improvement",
     "score": 90,
     "discovered_at": "2026-12-01 18:34:42 IST"
+  },
+  "2b5491216f5b0275": {
+    "id": "2b5491216f5b0275",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "source": "arXiv / Hugging Face (140 upvotes)",
+    "url": "https://huggingface.co/papers/2612.02442",
+    "crux": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses.",
+    "key_points": [
+      "💡 **Core Innovation:** The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods.",
+      "📊 **Key Results:** Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task.",
+      "🚀 **Why It Matters:** As models grow stronger, the best harness is the one that decides the least."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02442.pdf",
+    "category": "Autonomous Agents & Self-Improvement",
+    "score": 140,
+    "discovered_at": "2026-12-02 23:50:45 IST"
+  },
+  "bd586391f638555f": {
+    "id": "bd586391f638555f",
+    "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+    "source": "arXiv / Hugging Face (63 upvotes)",
+    "url": "https://huggingface.co/papers/2612.02431",
+    "crux": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences.",
+    "key_points": [
+      "💡 **Core Innovation:** Existing proxy metrics and model-based evaluators do not consistently align with human preferences.",
+      "📊 **Key Results:** Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context.",
+      "🚀 **Why It Matters:** Independent blinded judgments favor EvalOpt-guided over Seed-guided outputs at tie-aware preference rates of 60.8% for critique-guided refinement and 59.1% for reward-guided training."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02431.pdf",
+    "category": "Embodied & Multimodal AI",
+    "score": 63,
+    "discovered_at": "2026-12-02 23:50:45 IST"
+  },
+  "d1c878a2c8007037": {
+    "id": "d1c878a2c8007037",
+    "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+    "source": "arXiv / Hugging Face (57 upvotes)",
+    "url": "https://huggingface.co/papers/2612.02356",
+    "crux": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls.",
+    "key_points": [
+      "💡 **Core Innovation:** Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a co-evolving harness composer.",
+      "📊 **Key Results:** The ecosystem standardizes over 10,000 medical components, combining open-source domain resources with runtime controls extracted from published studies.",
+      "🚀 **Why It Matters:** More broadly, Sage-Med-Harness turns community-wide biomedical advances and verified workflows into an open, continually evolving foundation for generalist medical AI."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02356.pdf",
+    "category": "Autonomous Agents & Self-Improvement",
+    "score": 57,
+    "discovered_at": "2026-12-02 23:50:45 IST"
+  },
+  "66c78c26af4feaa1": {
+    "id": "66c78c26af4feaa1",
+    "title": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
+    "source": "arXiv / Hugging Face (20 upvotes)",
+    "url": "https://huggingface.co/papers/2611.39488",
+    "crux": "Instruction-guided image editors can perform requested edits while overlooking their physical consequences. In multi-turn editing, these consequences depend on states established by earlier edits, requiring both physical updates and state preservation.",
+    "key_points": [
+      "💡 **Core Innovation:** To this end, we propose DOMINO, a training-free, cause-and-effect-aware graph-based agent for physically plausible multi-turn image editing.",
+      "📊 **Key Results:** Each edited image provides the scene state for planning the next turn.",
+      "🚀 **Why It Matters:** Together, the framework and benchmark connect physical reasoning, spatial edit control, and real-world evaluation of state consistency across successive edits."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.39488.pdf",
+    "category": "Autonomous Agents & Self-Improvement",
+    "score": 20,
+    "discovered_at": "2026-12-02 23:50:45 IST"
+  },
+  "034a0a84f0ea4fc8": {
+    "id": "034a0a84f0ea4fc8",
+    "title": "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes",
+    "source": "arXiv / Hugging Face (19 upvotes)",
+    "url": "https://huggingface.co/papers/2611.36206",
+    "crux": "Reliable 3D scenes provide a foundation for interactive experiences and embodied simulation. Coding agents offer a flexible way to build and edit these scenes through executable programs that describe geometry, appearance, and layout.",
+    "key_points": [
+      "💡 **Core Innovation:** We introduce ReWorldBench, a benchmark for code-based reconstruction and editing of realistic 3D scenes.",
+      "📊 **Key Results:** Reliable 3D scenes provide a foundation for interactive experiences and embodied simulation.",
+      "🚀 **Why It Matters:** These results highlight the gap between executable code and visually faithful, physically plausible, and controllable 3D scenes."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.36206.pdf",
+    "category": "Autonomous Agents & Self-Improvement",
+    "score": 19,
+    "discovered_at": "2026-12-02 23:50:45 IST"
+  },
+  "2aee18748d6827d9": {
+    "id": "2aee18748d6827d9",
+    "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+    "source": "Anthropic Research",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5",
+    "crux": "<a href=\" target=\"_blank\">Wellbeing and AI use: a study of 2,000 Claude users</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic</font>",
+    "key_points": [],
+    "pdf_url": null,
+    "category": "Frontier AI Research",
+    "score": 95,
+    "discovered_at": "2026-12-02 23:50:46 IST"
   }
 }
