@@ -3120,5 +3120,152 @@
     "category": "Frontier AI Research",
     "score": 95,
     "discovered_at": "2026-12-02 23:50:46 IST"
+  },
+  "38e66d7f038f0559": {
+    "id": "38e66d7f038f0559",
+    "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+    "source": "arXiv / Hugging Face (194 upvotes)",
+    "url": "https://huggingface.co/papers/2612.04362",
+    "crux": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios.",
+    "key_points": [
+      "💡 **Core Innovation:** We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios.",
+      "📊 **Key Results:** Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions.",
+      "🚀 **Why It Matters:** By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.04362.pdf",
+    "category": "Embodied & Multimodal AI",
+    "score": 194,
+    "discovered_at": "2026-12-04 02:49:47 IST"
+  },
+  "47ab61690c5384fc": {
+    "id": "47ab61690c5384fc",
+    "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+    "source": "arXiv / Hugging Face (83 upvotes)",
+    "url": "https://huggingface.co/papers/2612.01618",
+    "crux": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexible model structure and concise training paradigm.",
+    "key_points": [
+      "💡 **Core Innovation:** We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context.",
+      "📊 **Key Results:** We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context.",
+      "🚀 **Why It Matters:** With 61B total / 7B activated parameters, our WeGen2 achieves the top-tier performance on 11 generation/editing benchmarks, and shows elaborate creation capacity on various challenging commercial applications."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.01618.pdf",
+    "category": "Alignment & Interpretability",
+    "score": 83,
+    "discovered_at": "2026-12-04 02:49:47 IST"
+  },
+  "54d40a48f12f7232": {
+    "id": "54d40a48f12f7232",
+    "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+    "source": "arXiv / Hugging Face (61 upvotes)",
+    "url": "https://huggingface.co/papers/2612.04349",
+    "crux": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see?",
+    "key_points": [
+      "💡 **Core Innovation:** Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs).",
+      "📊 **Key Results:** 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see?",
+      "🚀 **Paradigm Shift:** Experiments on DSI-Bench and VLM4D demonstrate consistent improvements over geometry-enhanced models."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.04349.pdf",
+    "category": "Embodied & Multimodal AI",
+    "score": 61,
+    "discovered_at": "2026-12-04 02:49:47 IST"
+  },
+  "85947f1c74176af8": {
+    "id": "85947f1c74176af8",
+    "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+    "source": "arXiv / Hugging Face (40 upvotes)",
+    "url": "https://huggingface.co/papers/2612.04359",
+    "crux": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video.",
+    "key_points": [
+      "💡 **Core Innovation:** We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray tokens and shared spatiotemporal positional encoding.",
+      "📊 **Key Results:** To capture 3D scene structure, we further introduce an auxiliary depth branch predicting depth from shared features.",
+      "🚀 **Paradigm Shift:** Experiments on synthetic and unseen real-world benchmarks demonstrate superior performance across most metrics."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.04359.pdf",
+    "category": "Reasoning & Frontier Architectures",
+    "score": 40,
+    "discovered_at": "2026-12-04 02:49:47 IST"
+  },
+  "9dbe8da21ff7b728": {
+    "id": "9dbe8da21ff7b728",
+    "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+    "source": "arXiv / Hugging Face (36 upvotes)",
+    "url": "https://huggingface.co/papers/2612.02018",
+    "crux": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models.",
+    "key_points": [
+      "💡 **Core Innovation:** Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models.",
+      "📊 **Key Results:** Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models.",
+      "🚀 **Why It Matters:** Experiments with eight frontier code agents and six state-of-the-art omni-reference video models reveals how upstream 3D construction, cross-modal prompting, and downstream reference conditioning interact across proxy levels, providing clear design principles for controllable agentic video generation."
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02018.pdf",
+    "category": "Autonomous Agents & Self-Improvement",
+    "score": 36,
+    "discovered_at": "2026-12-04 02:49:47 IST"
+  },
+  "720277e9ceb38f02": {
+    "id": "720277e9ceb38f02",
+    "title": "Looking back on the 2026 midterms",
+    "source": "Anthropic Research",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5",
+    "crux": "<a href=\" target=\"_blank\">Looking back on the 2026 midterms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic</font>",
+    "key_points": [],
+    "pdf_url": null,
+    "category": "Frontier AI Research",
+    "score": 95,
+    "discovered_at": "2026-12-04 02:49:48 IST"
+  },
+  "e4371cb63731db3a": {
+    "id": "e4371cb63731db3a",
+    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+    "source": "Google DeepMind",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFJXSTYyMXR1RmNUdmgxZWhSNU5HVndHbzh4eW9FU2hPNDhTQzlwa2pjYVZ0MUFIWFBUSUxCRTVnWGQwdEZ4eGpMWUd5UWJ4blVZRUdQUVdsY1d0cjdLZWw1NUZEYU5rUm5UTHRmN1lIOWViUnM2RG11ZUVCX1ExZWhpcXFCQlh3bEx4eDRLR3FaR1d4UE92TnpHWkhOU1RCUlVRa1F3?oc=5",
+    "crux": "<a href=\" target=\"_blank\">AlphaGenome 2: Deciphering how cells read DNA to better understand disease</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Google DeepMind</font>",
+    "key_points": [],
+    "pdf_url": null,
+    "category": "Frontier AI Research",
+    "score": 95,
+    "discovered_at": "2026-12-04 02:49:48 IST"
+  },
+  "06381857da611e9f": {
+    "id": "06381857da611e9f",
+    "title": "Resources and tools for advancing AI, together",
+    "source": "Meta AI Research",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9WRTlFZUVrT2Mwb2xLckdEOXRubmhlRkF0R1FZUXhDSkNzSEhvcHM5WVFvZEZrX1oyWDVNXzJkbWctX1Ut?oc=5",
+    "crux": "<a href=\" target=\"_blank\">Resources and tools for advancing AI, together</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AI at Meta</font>",
+    "key_points": [],
+    "pdf_url": null,
+    "category": "Frontier AI Research",
+    "score": 95,
+    "discovered_at": "2026-12-04 02:49:49 IST"
+  },
+  "b719c6158d7690ce": {
+    "id": "b719c6158d7690ce",
+    "title": "Rethinking governance for AI at scale",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "crux": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage.",
+    "key_points": [
+      "💡 **Core Innovation:** A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage.",
+      "📊 **Key Results:** A thoughtfully designed machine displays operational controls where users intuitively expect to find them.",
+      "🚀 **Why It Matters:** That kind of frictionless experience starts at the blueprint&#8230;"
+    ],
+    "pdf_url": null,
+    "category": "AI Systems & Infrastructure",
+    "score": 90,
+    "discovered_at": "2026-12-04 02:49:49 IST"
+  },
+  "aebaf3f3a6369d6e": {
+    "id": "aebaf3f3a6369d6e",
+    "title": "Building for two complementary modes of AI work",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "crux": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.",
+    "key_points": [
+      "💡 **Core Innovation:** With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.",
+      "📊 **Key Results:** With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy."
+    ],
+    "pdf_url": null,
+    "category": "Frontier AI Research",
+    "score": 90,
+    "discovered_at": "2026-12-04 02:49:49 IST"
   }
 }
