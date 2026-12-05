@@ -3,144 +3,93 @@
 > Automated high-signal executive intelligence briefing covering cutting-edge AI breakthroughs, research papers, and paradigm shifts from top primary sources (OpenAI, Google DeepMind, Anthropic, arXiv, Hugging Face, MIT Tech Review).
 
 [![AI Daily Briefing](https://github.com/actions/workflows/ai_daily_brief.yml/badge.svg)](https://github.com/actions/workflows/ai_daily_brief.yml)
-**Latest Edition:** `04 December 2026`  
+**Latest Edition:** `05 December 2026`  
 **Delivery Inboxes:** `anshu.airesearch@gmail.com`
 
 ---
 
 ## 🔬 Today's Top Breakthroughs & Paradigm Shifts
 
-### 1. EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments
-**🏛️ Source:** `arXiv / Hugging Face (194 upvotes)` &bull; **🏷️ Pillar:** `Embodied & Multimodal AI`
+### 1. Agentic Geometric Perception
+**🏛️ Source:** `arXiv / Hugging Face (72 upvotes)` &bull; **🏷️ Pillar:** `Autonomous Agents & Self-Improvement`
 
 > **The Crux (Simple English):**  
-> Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios.
+> AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies.
 
 **Key Takeaways & Paradigm Shift:**
-  - 💡 **Core Innovation:** We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios.
-  - 📊 **Key Results:** Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions.
-  - 🚀 **Why It Matters:** By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.
+  - 💡 **Core Innovation:** Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors.
+  - 📊 **Key Results:** AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure.
+  - 🚀 **Paradigm Shift:** AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure.
 
-🔗 **Primary Source URL:** [https://huggingface.co/papers/2612.04362](https://huggingface.co/papers/2612.04362) &bull; [📥 Download PDF](https://arxiv.org/pdf/2612.04362.pdf)
+🔗 **Primary Source URL:** [https://huggingface.co/papers/2612.06322](https://huggingface.co/papers/2612.06322) &bull; [📥 Download PDF](https://arxiv.org/pdf/2612.06322.pdf)
 
 ---
-### 2. WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation
-**🏛️ Source:** `arXiv / Hugging Face (83 upvotes)` &bull; **🏷️ Pillar:** `Alignment & Interpretability`
+### 2. AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression
+**🏛️ Source:** `arXiv / Hugging Face (45 upvotes)` &bull; **🏷️ Pillar:** `Reasoning & Frontier Architectures`
 
 > **The Crux (Simple English):**  
-> We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexible model structure and concise training paradigm.
+> Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss.
 
 **Key Takeaways & Paradigm Shift:**
-  - 💡 **Core Innovation:** We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context.
-  - 📊 **Key Results:** We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context.
-  - 🚀 **Why It Matters:** With 61B total / 7B activated parameters, our WeGen2 achieves the top-tier performance on 11 generation/editing benchmarks, and shows elaborate creation capacity on various challenging commercial applications.
+  - 💡 **Core Innovation:** Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models.
+  - 📊 **Key Results:** We further introduce a parameterized fake score to mitigate distribution mixing in standard fake-score estimation, providing more accurate distributional supervision.
+  - 🚀 **Paradigm Shift:** By narrowing the gap between student and teacher state distributions, DTR enables more accurate teacher velocity feedback and yields more stable generation than pure velocity regression.
 
-🔗 **Primary Source URL:** [https://huggingface.co/papers/2612.01618](https://huggingface.co/papers/2612.01618) &bull; [📥 Download PDF](https://arxiv.org/pdf/2612.01618.pdf)
+🔗 **Primary Source URL:** [https://huggingface.co/papers/2612.05524](https://huggingface.co/papers/2612.05524) &bull; [📥 Download PDF](https://arxiv.org/pdf/2612.05524.pdf)
 
 ---
-### 3. Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding
-**🏛️ Source:** `arXiv / Hugging Face (61 upvotes)` &bull; **🏷️ Pillar:** `Embodied & Multimodal AI`
+### 3. From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training
+**🏛️ Source:** `arXiv / Hugging Face (39 upvotes)` &bull; **🏷️ Pillar:** `Autonomous Agents & Self-Improvement`
 
 > **The Crux (Simple English):**  
-> Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see?
+> Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback.
 
 **Key Takeaways & Paradigm Shift:**
-  - 💡 **Core Innovation:** Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs).
-  - 📊 **Key Results:** 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see?
-  - 🚀 **Paradigm Shift:** Experiments on DSI-Bench and VLM4D demonstrate consistent improvements over geometry-enhanced models.
+  - 💡 **Core Innovation:** We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction.
+  - 📊 **Key Results:** While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback.
+  - 🚀 **Paradigm Shift:** A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results.
 
-🔗 **Primary Source URL:** [https://huggingface.co/papers/2612.04349](https://huggingface.co/papers/2612.04349) &bull; [📥 Download PDF](https://arxiv.org/pdf/2612.04349.pdf)
+🔗 **Primary Source URL:** [https://huggingface.co/papers/2612.05163](https://huggingface.co/papers/2612.05163) &bull; [📥 Download PDF](https://arxiv.org/pdf/2612.05163.pdf)
 
 ---
-### 4. WAMderer: Spatially Grounded World-Action Model for Coherent Traversals
-**🏛️ Source:** `arXiv / Hugging Face (40 upvotes)` &bull; **🏷️ Pillar:** `Reasoning & Frontier Architectures`
+### 4. Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents
+**🏛️ Source:** `arXiv / Hugging Face (34 upvotes)` &bull; **🏷️ Pillar:** `Autonomous Agents & Self-Improvement`
 
 > **The Crux (Simple English):**  
-> Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video.
+> Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts.
 
 **Key Takeaways & Paradigm Shift:**
-  - 💡 **Core Innovation:** We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray tokens and shared spatiotemporal positional encoding.
-  - 📊 **Key Results:** To capture 3D scene structure, we further introduce an auxiliary depth branch predicting depth from shared features.
-  - 🚀 **Paradigm Shift:** Experiments on synthetic and unseen real-world benchmarks demonstrate superior performance across most metrics.
+  - 💡 **Core Innovation:** We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts.
+  - 📊 **Key Results:** Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy.
+  - 🚀 **Why It Matters:** In closed-loop deployments with host replanning, the same frozen Guard cuts Qwen3.6 attack success from 36.58% to 8.26% on AgentDojo and 36.36% to 15.19% on AgentDyn, retaining 89.41% AgentDojo benign utility at 138.7 ms mean Guard wait time, 5.2x to 115x faster than baselines.
 
-🔗 **Primary Source URL:** [https://huggingface.co/papers/2612.04359](https://huggingface.co/papers/2612.04359) &bull; [📥 Download PDF](https://arxiv.org/pdf/2612.04359.pdf)
+🔗 **Primary Source URL:** [https://huggingface.co/papers/2612.06137](https://huggingface.co/papers/2612.06137) &bull; [📥 Download PDF](https://arxiv.org/pdf/2612.06137.pdf)
 
 ---
-### 5. PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization
-**🏛️ Source:** `arXiv / Hugging Face (36 upvotes)` &bull; **🏷️ Pillar:** `Autonomous Agents & Self-Improvement`
+### 5. Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing
+**🏛️ Source:** `arXiv / Hugging Face (29 upvotes)` &bull; **🏷️ Pillar:** `Reasoning & Frontier Architectures`
 
 > **The Crux (Simple English):**  
-> Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models.
+> Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch.
 
 **Key Takeaways & Paradigm Shift:**
-  - 💡 **Core Innovation:** Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models.
-  - 📊 **Key Results:** Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models.
-  - 🚀 **Why It Matters:** Experiments with eight frontier code agents and six state-of-the-art omni-reference video models reveals how upstream 3D construction, cross-modal prompting, and downstream reference conditioning interact across proxy levels, providing clear design principles for controllable agentic video generation.
+  - 💡 **Core Innovation:** Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video.
+  - 📊 **Key Results:** This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch.
+  - 🚀 **Why It Matters:** Across diverse video editors, editing tasks, and acceleration methods, our approach consistently improves the quality-compute trade-off, preserving visual fidelity even at aggressive acceleration rates of up to 10x in FLOPs.
 
-🔗 **Primary Source URL:** [https://huggingface.co/papers/2612.02018](https://huggingface.co/papers/2612.02018) &bull; [📥 Download PDF](https://arxiv.org/pdf/2612.02018.pdf)
+🔗 **Primary Source URL:** [https://huggingface.co/papers/2612.06310](https://huggingface.co/papers/2612.06310) &bull; [📥 Download PDF](https://arxiv.org/pdf/2612.06310.pdf)
 
 ---
-### 6. Looking back on the 2026 midterms
+### 6. Measuring model capabilities for pacing the frontier
 **🏛️ Source:** `Anthropic Research` &bull; **🏷️ Pillar:** `Frontier AI Research`
 
 > **The Crux (Simple English):**  
-> <a href=" target="_blank">Looking back on the 2026 midterms</a>&nbsp;&nbsp;<font color="#6f6f6f">Anthropic</font>
+> <a href=" target="_blank">Measuring model capabilities for pacing the frontier</a>&nbsp;&nbsp;<font color="#6f6f6f">Anthropic</font>
 
 **Key Takeaways & Paradigm Shift:**
+  - 💡 **Core Innovation:** <a href=" target="_blank">Measuring model capabilities for pacing the frontier</a>&nbsp;&nbsp;<font color="#6f6f6f">Anthropic</font>
 
-
-🔗 **Primary Source URL:** [https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5)
-
----
-### 7. AlphaGenome 2: Deciphering how cells read DNA to better understand disease
-**🏛️ Source:** `Google DeepMind` &bull; **🏷️ Pillar:** `Frontier AI Research`
-
-> **The Crux (Simple English):**  
-> <a href=" target="_blank">AlphaGenome 2: Deciphering how cells read DNA to better understand disease</a>&nbsp;&nbsp;<font color="#6f6f6f">Google DeepMind</font>
-
-**Key Takeaways & Paradigm Shift:**
-
-
-🔗 **Primary Source URL:** [https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFJXSTYyMXR1RmNUdmgxZWhSNU5HVndHbzh4eW9FU2hPNDhTQzlwa2pjYVZ0MUFIWFBUSUxCRTVnWGQwdEZ4eGpMWUd5UWJ4blVZRUdQUVdsY1d0cjdLZWw1NUZEYU5rUm5UTHRmN1lIOWViUnM2RG11ZUVCX1ExZWhpcXFCQlh3bEx4eDRLR3FaR1d4UE92TnpHWkhOU1RCUlVRa1F3?oc=5](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFJXSTYyMXR1RmNUdmgxZWhSNU5HVndHbzh4eW9FU2hPNDhTQzlwa2pjYVZ0MUFIWFBUSUxCRTVnWGQwdEZ4eGpMWUd5UWJ4blVZRUdQUVdsY1d0cjdLZWw1NUZEYU5rUm5UTHRmN1lIOWViUnM2RG11ZUVCX1ExZWhpcXFCQlh3bEx4eDRLR3FaR1d4UE92TnpHWkhOU1RCUlVRa1F3?oc=5)
-
----
-### 8. Resources and tools for advancing AI, together
-**🏛️ Source:** `Meta AI Research` &bull; **🏷️ Pillar:** `Frontier AI Research`
-
-> **The Crux (Simple English):**  
-> <a href=" target="_blank">Resources and tools for advancing AI, together</a>&nbsp;&nbsp;<font color="#6f6f6f">AI at Meta</font>
-
-**Key Takeaways & Paradigm Shift:**
-
-
-🔗 **Primary Source URL:** [https://news.google.com/rss/articles/CBMiREFVX3lxTE9WRTlFZUVrT2Mwb2xLckdEOXRubmhlRkF0R1FZUXhDSkNzSEhvcHM5WVFvZEZrX1oyWDVNXzJkbWctX1Ut?oc=5](https://news.google.com/rss/articles/CBMiREFVX3lxTE9WRTlFZUVrT2Mwb2xLckdEOXRubmhlRkF0R1FZUXhDSkNzSEhvcHM5WVFvZEZrX1oyWDVNXzJkbWctX1Ut?oc=5)
-
----
-### 9. Rethinking governance for AI at scale
-**🏛️ Source:** `MIT Technology Review` &bull; **🏷️ Pillar:** `AI Systems & Infrastructure`
-
-> **The Crux (Simple English):**  
-> The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage.
-
-**Key Takeaways & Paradigm Shift:**
-  - 💡 **Core Innovation:** A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage.
-  - 📊 **Key Results:** A thoughtfully designed machine displays operational controls where users intuitively expect to find them.
-  - 🚀 **Why It Matters:** That kind of frictionless experience starts at the blueprint&#8230;
-
-🔗 **Primary Source URL:** [https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/)
-
----
-### 10. Building for two complementary modes of AI work
-**🏛️ Source:** `MIT Technology Review` &bull; **🏷️ Pillar:** `Frontier AI Research`
-
-> **The Crux (Simple English):**  
-> To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.
-
-**Key Takeaways & Paradigm Shift:**
-  - 💡 **Core Innovation:** With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.
-  - 📊 **Key Results:** With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.
-
-🔗 **Primary Source URL:** [https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/](https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/)
+🔗 **Primary Source URL:** [https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5](https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5)
 
 
 ---
